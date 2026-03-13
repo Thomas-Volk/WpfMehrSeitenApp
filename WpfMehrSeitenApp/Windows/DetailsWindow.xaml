@@ -1,0 +1,25 @@
+﻿<Window x:Class="WpfMehrseitenApp.Windows.DetailsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Kundendetails" Height="250" Width="400"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize">
+    <Grid Margin="20">
+        <StackPanel>
+            <TextBlock Text="Kundendetails"
+                       FontSize="24"
+                       FontWeight="Bold"
+                       Margin="0,0,0,20"/>
+
+            <TextBlock x:Name="TxtCustomerName"
+                       FontSize="18"
+                       Margin="0,0,0,30"/>
+
+            <Button Content="Fenster schließen"
+                    Width="150"
+                    Height="35"
+                    HorizontalAlignment="Left"
+                    Click="Close_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
